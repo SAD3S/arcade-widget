@@ -1,0 +1,22 @@
+ARCADE — widget de mini-jeux (Mac et Windows, mêmes jeux et mêmes visuels)
+
+MAC (macOS 13 ou plus récent, Apple Silicon et Intel)
+1. Glisse « Arcade.app » (dossier Mac) dans le dossier Applications.
+2. Premier lancement : clic droit sur Arcade > Ouvrir > Ouvrir.
+   Si macOS dit que l'app est « endommagée », ouvre le Terminal et tape :
+   xattr -dr com.apple.quarantine /Applications/Arcade.app
+3. Le widget apparaît sur le bureau et se lance tout seul à chaque démarrage.
+
+WINDOWS (Windows 10 ou 11, 64 bits)
+1. Copie le dossier « Arcade » (dossier Windows) où tu veux, par exemple dans Documents.
+2. Double-clique sur Arcade.exe.
+   Si Windows affiche « Windows a protégé votre ordinateur » : clique sur
+   « Informations complémentaires » puis « Exécuter quand même ».
+3. Le widget apparaît en haut à droite et se lance tout seul à chaque démarrage.
+   (Effet verre sur Windows 11 ; fond uni sur Windows 10.)
+
+UTILISATION (les deux versions)
+- Déplacer : attrape la petite barre en haut du widget.
+- Agrandir / réduire : tire sur un bord ou un coin (tailles de widget 1, 2, 3 blocs…).
+- Mettre au premier plan pour jouer : Option+Maj+A (Mac) / Alt+Maj+A (Windows).
+- Quitter : clic droit sur la barre du haut > Quitter Arcade.

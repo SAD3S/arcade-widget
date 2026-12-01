@@ -1,0 +1,6 @@
+# build outputs
+build/
+windows/dist/
+windows/node_modules/
+windows/index.html
+.DS_Store
